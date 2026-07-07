@@ -8,7 +8,7 @@ import ru.practicum.shareit.booking.model.BookingResponseDto;
 import ru.practicum.shareit.item.model.Item;
 import ru.practicum.shareit.user.model.User;
 
-@Mapper(componentModel =  "spring")
+@Mapper(componentModel = "spring")
 public interface BookingMapper {
     @Mapping(target = "id", ignore = true)
     @Mapping(target = "status", constant = "WAITING")
