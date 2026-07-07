@@ -23,7 +23,9 @@ public class UserDto {
 
     private String registrationDate;
 
-    public interface OnCreate {}
+    public interface OnCreate {
+    }
 
-    public interface OnUpdate {}
+    public interface OnUpdate {
+    }
 }

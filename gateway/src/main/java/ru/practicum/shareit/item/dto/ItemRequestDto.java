@@ -26,7 +26,9 @@ public class ItemRequestDto {
 
     private Long requestId;
 
-    public interface OnCreate {}
+    public interface OnCreate {
+    }
 
-    public interface OnUpdate {}
+    public interface OnUpdate {
+    }
 }

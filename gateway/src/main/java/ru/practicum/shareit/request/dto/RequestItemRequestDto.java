@@ -15,5 +15,6 @@ public class RequestItemRequestDto {
     @Size(min = 1, max = 1000)
     private String description;
 
-    public interface OnCreate {}
+    public interface OnCreate {
+    }
 }
